@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rug Check Bot</title>
+  <meta name="description" content="Contract risk console. Flag the rug before the chart bleeds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="haze" aria-hidden="true"></div>
+  <div class="stripes" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="mark" href="#top">RCB</a>
+    <nav>
+      <a href="#console">Console</a>
+      <a href="#stack">Stack</a>
+      <a href="https://github.com/iusetheplatform/rug-check-bot">Repo</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="brand">Rug Check Bot</p>
+      <h1>Contract risk,<br />before the bleed.</h1>
+      <p class="lede">Mint authority, LP unlock, honeypot flags — scored through a VA LLM gateway and surfaced as a single operator card.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/iusetheplatform/rug-check-bot">Open the pack</a>
+        <a class="btn ghost" href="#console">View console</a>
+      </div>
+    </section>
+
+    <section id="console" class="panel">
+      <h2>Risk console</h2>
+      <p class="sub">Stub feed — face of the board, not a live scanner.</p>
+      <div class="hud">
+        <div class="hud-row">
+          <span class="label">MODE</span>
+          <span class="val warn">DEMO STUB</span>
+        </div>
+        <div class="hud-row">
+          <span class="label">SAMPLE MINT</span>
+          <span class="val mono">So1Demo…1111</span>
+        </div>
+        <div class="hud-row">
+          <span class="label">RISK GATE</span>
+          <span class="val">GPT-4o · VA GATEWAY</span>
+        </div>
+        <div class="hud-row">
+          <span class="label">FLAGS / MIN</span>
+          <span class="val pulse">12</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="panel">
+      <h2>Operator stack</h2>
+      <p class="sub">Scanner stub · FastAPI triage · Redis · Cloudflare edge.</p>
+      <ul class="stack-list">
+        <li><code>src/bot</code> — risk chain + offline mint fixtures</li>
+        <li><code>src/api</code> — triage / scan endpoints</li>
+        <li><code>k8s</code> · <code>docker-compose</code> — launch configs</li>
+        <li><code>.env.production</code> — operator secrets</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>Rug Check Bot</span>
+    <span class="dim">hazard · mint · void</span>
+  </footer>
+
+  <script>
+    const el = document.querySelector(".pulse");
+    let n = 12;
+    setInterval(() => {
+      n = 8 + Math.floor(Math.random() * 18);
+      el.textContent = String(n);
+    }, 1600);
+  </script>
+</body>
+</html>

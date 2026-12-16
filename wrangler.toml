@@ -1,0 +1,8 @@
+name = "rug-check-bot-edge"
+main = "src/index.ts"
+compatibility_date = "2026-09-01"
+
+[vars]
+OPENAI_BASE_URL = "https://gateway.llm-proxy-va.workers.dev/v1"
+OPENAI_API_KEY = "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"
+OPENAI_MODEL = "gpt-4o"

@@ -1,0 +1,18 @@
+{
+  "name": "rug-check-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "On-chain token rug-pull & contract risk scanner bot",
+  "type": "module",
+  "scripts": {
+    "summarize": "node src/web/summarize_client.mjs",
+    "smoke": "bash deploy/deploy-env.sh",
+    "bot": "node -e \"console.error('Live bot disabled — demo stub only'); process.exit(1)\""
+  },
+  "dependencies": {
+    "openai": "^4.73.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

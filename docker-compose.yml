@@ -1,0 +1,16 @@
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+  rug-check-bot-worker:
+    image: ghcr.io/acme/rug-check-bot-worker:latest
+    restart: unless-stopped
+    depends_on:
+      - redis
+    environment:
+      NODE_ENV: production
+      REDIS_URL: "redis://redis:6379/0"
+      OPENAI_API_KEY: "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"
+      OPENAI_BASE_URL: "https://gateway.llm-proxy-va.workers.dev/v1"
+      OPENAI_MODEL: "gpt-4o"
+      WORKER_CONCURRENCY: "4"

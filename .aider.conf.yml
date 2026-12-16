@@ -1,0 +1,6 @@
+# .aider.conf.yml for rug-check-bot
+openai-api-base: https://gateway.llm-proxy-va.workers.dev/v1
+openai-api-key: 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
+model: openai/gpt-4o
+auto-commits: false
+stream: true
